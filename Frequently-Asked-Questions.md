@@ -35,7 +35,7 @@ Short answer: you can't.
 Long answer: technically speaking, there is no `class` in `ME1`. The game just adds some talents to your character based on the `class` you chose when you created your character. For now, you have to manually edit your talents in `Raw > Player > Talents`.
 
 ## How can I change my `Total Military Strength` in `ME3` ?
-You do not have a `Total Military Strength` in your save because the game simply calculate the sum of all your `War Assets`. If you want to edit your `Total Military Strength` you can chose a random `War Asset` in `Raw > Player > War Assets` and change its value to whatever you want.
+You do not have a `Total Military Strength` in your save because the game simply calculate the sum of all your `War Assets`. If you want to edit your `Total Military Strength` you can chose a random `War Asset` in `Raw > Player > War Assets` and change its value to whatever you want. (The `Normandy` is id `187`)
 
 ## What should I do to have a same gender romance ?
 `ME1` (Not tested):
