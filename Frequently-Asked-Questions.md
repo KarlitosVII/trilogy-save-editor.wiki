@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## I got this error `Failed to parse plot/me1_known_plot.ron, the system cannot find the path specified. (OS error 3)`
 You did not properly extracted the zip archive and the `plot` folder is missing. The `plot` folder have to be in the same directory of the executable.
 
