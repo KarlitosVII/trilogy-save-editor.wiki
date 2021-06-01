@@ -1,1 +1,1 @@
-Welcome to the trilogy-save-editor wiki!
+[Frequently Asked Questions](https://github.com/KarlitosVII/trilogy-save-editor/wiki/Frequently-Asked-Questions)
