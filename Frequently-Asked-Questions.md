@@ -25,6 +25,10 @@ If you want to change your face, you have to:
 2. Export his/her `Head Morph`
 3. Import this very `Head Morph` into your save
 
+## I've edited my `Head Morph` but now my camera is stuck under the map
+If you mess up with your head morph, the game can't load it properly and your camera is stuck under the map.
+This happens most often when you enter a texture that does not exist in the game. 
+
 ## How can I change my class in `ME1` ?
 Short answer: you can't.
 
