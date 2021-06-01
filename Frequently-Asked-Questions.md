@@ -1,0 +1,43 @@
+# Frequently Asked Questions
+
+## I got this error `Failed to parse plot/me1_known_plot.ron, the system cannot find the path specified. (OS error 3)`
+You did not properly extracted the zip archive and the `plot` folder is missing. The `plot` folder have to be in the same directory of the executable.
+
+## I see a list of changelogs but I don't know what to do
+There is a red `Open` button on the top left of the window, you can't miss it.
+
+## Some of plot flags are incorrect
+- Garrus showing as Renegade instead of Paragon
+- Intimidated Jeong instead of Convinced
+- Both Charmed/Intimidated flags are checked for Conrad
+- None of the Al'Jilani/Fourth Estate Flags are checked
+- And maybe others
+
+Those are bugs in `ME1`, not `TSE`. My editor reads the plots as they are in your save. If it is buggy in your save, it will show up buggy in `TSE`.
+
+## When I edit my `Identity Code` my appearance doesn't not change in-game
+This is because the game use this text only to show your `Identity Code` in game menus and when you import your save.
+
+If you want to change your face, you have to:
+1. Create a new character
+2. Export his/her `Head Morph`
+3. Import this very `Head Morph` into your save
+
+## How can I change my class in `ME1` ?
+Short answer: you can't.
+
+Long answer: technically speaking, there is no `class` in `ME1`. The game just adds some talents to your character based on the `class` you chose when you created your character. For now, you have to manually edit your talents in `Raw > Player > Talent`.
+
+## How can I change my `Total Military Strength` in `ME3` ?
+You do not have a `Total Military Strength` in your save because the game simply calculate the sum of all your `War Assets`. If you want to edit your `Total Military Strength` you can chose a random `War Asset` in `Raw > Player > War Assets` and change its value to whatever you want.
+
+## What should I do to have a same gender romance ?
+`ME1` (Not tested):
+1. Set `Romance progress` to `5`
+2. Tick `Romancing Character`
+
+`ME2`:
+1. Just set `Romance progress` to `5`
+
+`ME3`:
+1. I'm not really sure, I need some user feedback.
