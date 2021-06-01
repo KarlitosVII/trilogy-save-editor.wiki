@@ -17,7 +17,7 @@ There is a red `Open` button on the top left of the window, you can't miss it.
 
 Those are bugs in `ME1`, not `TSE`. My editor reads the plots as they are in your save. If it is buggy in your save, it will show up buggy in `TSE`.
 
-## When I edit my `Identity Code` my appearance doesn't not change in-game
+## When I edit my `Identity Code` my appearance doesn't change in-game
 This is because the game use this text only to show your `Identity Code` in game menus and when you import your save.
 
 If you want to change your face, you have to:
