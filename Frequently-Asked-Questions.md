@@ -34,6 +34,9 @@ Short answer: you can't.
 
 Long answer: technically speaking, there is no `class` in `ME1`. The game just adds some talents to your character based on the `class` you chose when you created your character. For now, you have to manually edit your talents in `Raw > Player > Talents`.
 
+## My powers keep resetting in `ME3`
+If you have more talent points than you should have for your level, the game will reset your powers and recalculate your talent points. If you want to change that you have to edit your `coalesced` and that is beyond the scope of `TSE`.
+
 ## How can I change my `Total Military Strength` in `ME3` ?
 You do not have a `Total Military Strength` in your save because the game simply calculate the sum of all your `War Assets`. If you want to edit your `Total Military Strength` you can chose a random `War Asset` in `Raw > Player > War Assets` and change its value to whatever you want. (The `Normandy` is id `187`)
 
