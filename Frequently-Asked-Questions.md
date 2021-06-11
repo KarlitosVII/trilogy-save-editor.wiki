@@ -35,7 +35,7 @@ Short answer: you can't.
 Long answer: technically speaking, there is no `class` in `ME1`. The game just adds some talents to your character based on the `class` you chose when you created your character. For now, you have to manually edit your talents in `Raw > Player > Talents`.
 
 ## When I add a power from an other class in `ME2/3` it doesn't work
-You can't add a power from an other class without modding your game. The game will remove it instantly. You can only add a power with the "bonus power" property.
+You can't add a power from an other class without modding your game. The game will remove it instantly. You can only add a power with the `bonus power` property.
 
 ## My powers keep resetting in `ME3`
 If you have more talent points than you should for your level, the game will reset your powers and recalculate your talent points. If you want to change that you have to edit your `coalesced` and this is beyond the scope of `TSE`.
