@@ -3,7 +3,7 @@
 Failed to parse databases/me1_plot_db.ron
 The system cannot find the path specified. (os error 3)
 ```
-You did not properly extracted the zip archive and the `plot` folder is missing. The `plot` folder have to be in the same directory of the executable.
+You did not properly extracted the zip archive and the `databases` folder is missing. The `databases` folder have to be in the same directory of the executable.
 
 ## I see a list of changelogs but I don't know what to do
 There is a red `Open` button on the top left of the window, you can't miss it.
