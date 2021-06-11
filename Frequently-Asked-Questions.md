@@ -1,6 +1,6 @@
 ## I got this error :
 ```
-Failed to parse plot/me1_known_plot.ron
+Failed to parse databases/me1_plot_db.ron
 The system cannot find the path specified. (os error 3)
 ```
 You did not properly extracted the zip archive and the `plot` folder is missing. The `plot` folder have to be in the same directory of the executable.
