@@ -1,4 +1,4 @@
-### Table of content
+### Table of contents
 - [I got this error :](#i-got-this-error-)
 - [I see a list of changelogs but I don't know what to do](#i-see-a-list-of-changelogs-but-i-dont-know-what-to-do)
 - [Some of plot flags are incorrect](#some-of-plot-flags-are-incorrect)
