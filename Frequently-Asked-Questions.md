@@ -1,3 +1,15 @@
+### Table of content
+- [I got this error :](#i-got-this-error-)
+- [I see a list of changelogs but I don't know what to do](#i-see-a-list-of-changelogs-but-i-dont-know-what-to-do)
+- [Some of plot flags are incorrect](#some-of-plot-flags-are-incorrect)
+- [When I edit my `Identity Code` my appearance doesn't change in-game](#when-i-edit-my-identity-code-my-appearance-doesnt-change-in-game)
+- [I've edited my `Head Morph` but now my camera is stuck under the map](#ive-edited-my-head-morph-but-now-my-camera-is-stuck-under-the-map)
+- [How can I change my class in `ME1` ?](#how-can-i-change-my-class-in-me1-)
+- [When I add a power from an other class in `ME2/3` it doesn't work](#when-i-add-a-power-from-an-other-class-in-me23-it-doesnt-work)
+- [My powers keep resetting in `ME3`](#my-powers-keep-resetting-in-me3)
+- [How can I change my `Total Military Strength` in `ME3` ?](#how-can-i-change-my-total-military-strength-in-me3-)
+- [What should I do to have a same gender romance ?](#what-should-i-do-to-have-a-same-gender-romance-)
+
 ## I got this error :
 ```
 Failed to parse databases/me1_plot_db.ron
