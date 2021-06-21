@@ -5,7 +5,7 @@
 - [When I edit my `Identity Code` my appearance doesn't change in-game](#when-i-edit-my-identity-code-my-appearance-doesnt-change-in-game)
 - [I've edited my `Head Morph` but now my camera is stuck under the map](#ive-edited-my-head-morph-but-now-my-camera-is-stuck-under-the-map)
 - [How can I change my class in `ME1` ?](#how-can-i-change-my-class-in-me1-)
-- [When I add a power from an other class in `ME2/3` it doesn't work](#when-i-add-a-power-from-an-other-class-in-me23-it-doesnt-work)
+- [When I add a power from another class in `ME2/3` for myself or my squadmate, it does not work](#when-i-add-a-power-from-another-class-in-me23-for-myself-or-my-squadmate-it-does-not-work)
 - [My powers keep resetting in `ME3`](#my-powers-keep-resetting-in-me3)
 - [How can I change my `Total Military Strength` in `ME3` ?](#how-can-i-change-my-total-military-strength-in-me3-)
 - [What should I do to have a same gender romance ?](#what-should-i-do-to-have-a-same-gender-romance-)
@@ -46,7 +46,7 @@ Short answer: you can't.
 
 Long answer: technically speaking, in `ME1` there is a combination of different data that define your class based on the `class` you chose when you created your character. For now, the best you can do is manually edit your talents in `Raw > Player > Talents`.
 
-## When I add a power from an other class in `ME2/3` it doesn't work
+## When I add a power from another class in `ME2/3` for myself or my squadmate, it does not work
 You can't add a power from an other class without modding your game. The game will remove it instantly. You can only add a power with the `bonus power` property.
 
 ## My powers keep resetting in `ME3`
