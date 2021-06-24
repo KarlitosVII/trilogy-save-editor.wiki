@@ -1,7 +1,7 @@
 ### Table of Contents
 - [I got this error :](#i-got-this-error-)
 - [I see a list of changelogs but I don't know what to do](#i-see-a-list-of-changelogs-but-i-dont-know-what-to-do)
-- [When I edit my `Identity Code` my appearance doesn't change in-game](#when-i-edit-my-identity-code-my-appearance-doesnt-change-in-game)
+- [How can I edit my appearance ? / When I edit my `Identity Code` my appearance doesn't change in-game](#how-can-i-edit-my-appearance---when-i-edit-my-identity-code-my-appearance-doesnt-change-in-game)
 - [I've edited my `Head Morph` but now my camera is stuck under the map](#ive-edited-my-head-morph-but-now-my-camera-is-stuck-under-the-map)
 - [How can I change my class in `ME1` ?](#how-can-i-change-my-class-in-me1-)
 - [When I add a power from another class in `ME2/3` for myself or my squadmate, it does not work](#when-i-add-a-power-from-another-class-in-me23-for-myself-or-my-squadmate-it-does-not-work)
@@ -19,7 +19,7 @@ You did not properly extracted the zip archive and the `databases` folder is mis
 ## I see a list of changelogs but I don't know what to do
 There is a red `Open` button on the top left of the window, you can't miss it.
 
-## When I edit my `Identity Code` my appearance doesn't change in-game
+## How can I edit my appearance ? / When I edit my `Identity Code` my appearance doesn't change in-game
 This is because the game use this text only to show your `Identity Code` in game menus and when you import your save.
 
 If you want to change your face, you have to:
