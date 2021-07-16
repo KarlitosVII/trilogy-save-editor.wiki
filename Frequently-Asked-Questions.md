@@ -24,7 +24,7 @@ There is a red `Open` button on the top left of the window, you can't miss it.
 ## How can I edit my appearance ? / When I edit my `Identity Code` my appearance doesn't change in-game
 This is because the game use this text only to show your `Identity Code` in game menus and when you import your save.
 
-If you want to change your face, you have to:
+If you want to change your appearance, you have to:
 1. Create a new character
 2. Export his/her `Head Morph`
 3. Import this very `Head Morph` into your save
