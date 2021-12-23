@@ -3,7 +3,6 @@
 - [I see a list of changelogs but I don't know what to do](#i-see-a-list-of-changelogs-but-i-dont-know-what-to-do)
 - [How can I edit my appearance ? / When I edit my `Identity Code` my appearance doesn't change in-game](#how-can-i-edit-my-appearance---when-i-edit-my-identity-code-my-appearance-doesnt-change-in-game)
 - [I've edited my `Head Morph` but now my camera is stuck under the map](#ive-edited-my-head-morph-but-now-my-camera-is-stuck-under-the-map)
-- [How can I change my class in `ME1` ?](#how-can-i-change-my-class-in-me1-)
 - [When I add some `Paragon / Renegade` points in ME1, my `Charm / Intimidate` skill is not increased](#when-i-add-some-paragon--renegade-points-in-me1-my-charm--intimidate-skill-is-not-increased)
 - [When I add a power from another class in `ME2/3` for myself or my squadmate, it does not work](#when-i-add-a-power-from-another-class-in-me23-for-myself-or-my-squadmate-it-does-not-work)
 - [My powers keep resetting in `ME3`](#my-powers-keep-resetting-in-me3)
@@ -16,7 +15,7 @@
 Failed to parse databases/me1_plot_db.ron
 The system cannot find the path specified. (os error 3)
 ```
-You did not properly extracted the zip archive and the `databases` folder is missing. The `databases` folder have to be in the same directory of the executable.
+You did not properly installed `TSE` and the `databases` folder is missing. The `databases` folder have to be in the same directory of the executable.
 
 ## I see a list of changelogs but I don't know what to do
 There is a red `Open` button on the top left of the window, you can't miss it.
@@ -32,11 +31,6 @@ If you want to change your appearance, you have to:
 ## I've edited my `Head Morph` but now my camera is stuck under the map
 If you mess up with your head morph, the game can't load it properly and your camera is stuck under the map.
 This happens most often when you enter a texture that does not exist in the game. 
-
-## How can I change my class in `ME1` ?
-Short answer: you can't.
-
-Long answer: technically speaking, in `ME1` there is a combination of different data that define your class based on the `class` you chose when you created your character. For now, the best you can do is manually edit your talents in `Raw > Player > Talents`.
 
 ## When I add some `Paragon / Renegade` points in ME1, my `Charm / Intimidate` skill is not increased
 Because you don't add `Paragon / Renegade` points legitimately, you have to increase manually your `Charm / Intimidate` current rank and max rank in `Raw > Player > Complex Talents`. (`Charm` is id `108`, `Intimidate` is id `109`)
@@ -59,7 +53,7 @@ You do not have a `Total Military Strength` in your save because the game simply
 1. Just set `Romance progress` to `5`
 
 `ME3`:
-1. I'm not really sure, I need some user feedback.
+1. I'm not really sure, but it seems to be more or less like ME2.
 
 ## My PS4 save has no `.ps4sav` file / When I try to open a PS4 save I got `Unsupported file` error
 You have to decrypt your save with 3rd party tools first and this is beyond the scope of TSE.
